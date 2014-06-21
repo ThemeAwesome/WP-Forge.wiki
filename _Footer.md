@@ -1,0 +1,1 @@
+WP-Forge, a [Responsive WordPress Theme](http://themeawesome.com/responsive-wordpress-theme/) &bull; &copy; 2014 - ThemeAwesome.com
