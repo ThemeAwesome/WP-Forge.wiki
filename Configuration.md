@@ -11,4 +11,6 @@ When using the Theme Customizer you will notice that some of the sections, such 
 * Change the tagline (site description) of your site
 * Hide the site title and tagline
 
+Once you are satisfied with your changes in this section, click "Save and Publish" once you are done.
 
+### Navigation Section
