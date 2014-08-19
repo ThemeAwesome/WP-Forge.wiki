@@ -2,4 +2,13 @@ Once you have uploaded WP-Forge and it is activated, go to Appearance > Customiz
 
 ![](http://themeawesome.com/images/theme-customizer.jpg)
 
-### Header Section### 
+When using the Theme Customizer you will notice that some of the sections, such as the header and footer sections, will display the changes as you make them. Other sections will "refresh" periodically and then you will see the changes.
+
+### Header Section
+
+* If you like to use a logo you can upload it here
+* Change the title of your site
+* Change the tagline (site description) of your site
+* Hide the site title and tagline
+
+
