@@ -1,3 +1,5 @@
-Once you have uploaded WP-Forge and activated it, go to _**Appearance > Customize**_
+Once you have uploaded WP-Forge and it is activated, go to Appearance > Customize
 
 ![](http://themeawesome.com/images/theme-customizer.jpg)
+
+### Header Section### 
