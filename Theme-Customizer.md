@@ -24,3 +24,9 @@ The Navigation section deals with the Menu areas of your theme. In order for you
 * **Main Menu** - Select the menu you would like to appear in the header section of your theme
 * **Footer Menu** - Select the menu you would like to appear in the footer section of your theme
 * **Social Menu** - Select the menu you would like to appear if you are using the social menu in your theme. You can read this post about [setting up and configuring the Social Menu](http://themeawesome.com/wp-forge-updated-v5-1-0/)
+
+Once you are satisfied with your changes in this section, click **"Save and Publish"** once you are done.
+
+### Top-Bar & Off-Canvas Section
+
+![](http://themeawesome.com/images/top-bar-off-canvas.png)
