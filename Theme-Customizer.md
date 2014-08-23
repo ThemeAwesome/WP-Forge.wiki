@@ -8,10 +8,10 @@ When using the Theme Customizer you will notice that some of the sections, such 
 
 ![](http://themeawesome.com/images/header-section.png)
 
-* If you like to use a logo you can upload it here
-* Change the title of your site
-* Change the tagline (site description) of your site
-* Hide the site title and tagline
+* **Site Logo** - If you like to use a logo you can upload it here
+* **Site Title** - Change the title of your site
+* **Tagline** - Change the tagline (site description) of your site
+* **Show Title & Tagline** - Check to show Site Title and tagline, uncheck toHide the site title and tagline
 
 Once you are satisfied with your changes in this section, click "Save and Publish" once you are done.
 
