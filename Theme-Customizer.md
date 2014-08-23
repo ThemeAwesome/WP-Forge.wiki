@@ -13,6 +13,14 @@ When using the Theme Customizer you will notice that some of the sections, such 
 * **Tagline** - Change the tagline (site description) of your site
 * **Show Title & Tagline** - Check to show Site Title and tagline, uncheck toHide the site title and tagline
 
-Once you are satisfied with your changes in this section, click "Save and Publish" once you are done.
+Once you are satisfied with your changes in this section, click **"Save and Publish"** once you are done.
 
 ### Navigation Section
+
+![](http://themeawesome.com/images/navigation-section.png)
+
+The Navigation section deals with the Menu areas of your theme. In order for you to utilize this area properly, I would recommend you create the menus before hand. Please refer to the WordPress Codex on Menus [Appearance Menus Screen](http://codex.wordpress.org/Appearance_Menus_Screen) if you are new to WordPress and not familiar with creating menus.
+
+* **Main Menu** - Select the menu you would like to appear in the header section of your theme
+* **Footer Menu** - Select the menu you would like to appear in the footer section of your theme
+* **Social Menu** - Select the menu you would like to appear if you are using the social menu in your theme. You can read this post about [setting up and configuring the Social Menu](http://themeawesome.com/wp-forge-updated-v5-1-0/)
