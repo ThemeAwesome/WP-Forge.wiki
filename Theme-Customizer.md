@@ -30,3 +30,5 @@ Once you are satisfied with your changes in this section, click **"Save and Publ
 ### Top-Bar & Off-Canvas Section
 
 ![](http://themeawesome.com/images/top-bar-off-canvas.png)
+
+The Top-Bar & Off-Canvas section of the Theme Customizer deals with the
